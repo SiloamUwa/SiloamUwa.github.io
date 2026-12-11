@@ -1,0 +1,398 @@
+:root {
+    --dark: #0f172a;
+    --dark-light: #1e293b;
+    --accent: #21a0c7;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--dark);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ========== NAVIGATION BAR ==========*/
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 8%;
+    background-color: rgba(15, 23, 42, 0.95);
+    border-bottom: 1px solid var(--dark-light);
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+/* ========== HERO SECTION ==========*/
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 4rem 8%;
+}
+
+.greeting {
+    color: var(--accent);
+    font-weight: 2.8rem;
+    font-size: 1.1rem;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+    margin: 0.5rem 0;
+}
+
+.hero h2 {
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--muted);
+    margin-bottom: 1rem;
+}
+
+.tagline {
+    max-width: 550px;
+    color: var(--muted);
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero-badge {
+    text-align: center;
+}
+
+.avatar {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--dark);
+    background: linear-gradient(135deg, var(--accent), #1664a3);
+    box-shadow: 0 0 60px rgba(34, 83, 197, 0.35);
+    margin: 0 auto 1.5rem;
+}
+
+.status {
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--accent);
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1;}
+    50% {opacity: 0.3;}
+}
+
+/* =========== BUTTONS ==========*/
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.6rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: var(--dark);
+}
+
+.btn-outline {
+    background-color: var(--accent);
+    color: var(--dark);
+    border: 2px;
+}
+
+.btn-outline:hover {
+    background-color: var(--accent);
+    color: var(--dark);
+}
+
+/* ========== GENERAL SECTION STYLES ==========*/
+
+.section {
+    padding: 5rem 8%;
+}
+.section-alt {
+    background-color: #111c33;
+}
+
+.section-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* green line under each section title */
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent);
+    margin: 0.6rem auto 0;
+    border-radius: 2px;
+}
+
+/* ==================== ABOUT ====================*/
+.about-content {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+    color: var(--muted);
+}
+
+.about-content p {
+    margin-bottom: 1rem;
+}
+
+/* ========== CARDS (used for Skills and Projects) CSS Grid makes them wrap automatically ==========*/
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: var(--dark-light);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px soild transparent;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+}
+.card-icon {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 0.8rem;
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.tags {
+    margin-top: 1.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}.tags span {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.8rem;
+    border-radius: 20px;
+    background-color: rgba(28, 4, 167, 0.15);
+    color: var(--accent);
+}
+
+/* .coming-soon {
+    opacity: 0.7;
+} 
+*/
+
+/* ===================== EDUCATION TIMELINE ==================== */
+
+.timeline {
+    max-width: 700px;
+    margin: 0 auto;
+    border-left: 3px soild var(--accent);
+    padding-left: 2rem;
+}
+
+.timeline-item {
+    position: relative;
+}
+
+/*==================== Green circle on the timeline ====================*/
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -2.6rem;
+    top: 0.4rem;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: var(--accent);
+}
+
+.timeline-date {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.timeline-item h3 {
+    font-size: 1.3rem;
+}
+
+.school {
+    font-weight: 500;
+}
+
+.timeline-item p {
+    color: var(--muted);
+}
+
+.courses {
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+/* ========================= CONTACT ======================= */
+
+.contact {
+    text-align: center;
+}
+
+.contact-intro {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    color: var(--muted);
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.location {
+    color: var(--muted);
+}
+
+/* ============================= FOOTER ============================ */
+
+.footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--dark-light);
+}
+
+/* ===== RESPONSIVE DESIGN (phones and tablets) These rules apply when the screen is 768px wide or less ===== */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 0.6rem;
+        padding: 1rem 5%;
+    }
+
+    .nav-links {
+        gap: 1rem;
+        font-size: 0.9rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse; /* avatar goes on top */
+        text-align: center;
+        padding: 3rem 5%;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.1rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .avatar {
+        width: 150px;
+        height: 150px;
+        font-size: 3rem;
+    }
+
+    .section {
+        pad: 4rem 5%;
+    }
+}
