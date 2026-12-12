@@ -347,6 +347,20 @@ a {
     color: var(--muted);
 }
 
+/* =========================== BACKGROUND IMAGE ============================ */
+
+.hero {
+    background-image: linear-gradient (rgba (15, 23, 42, 0.82), rgba(15, 23, 42, 0.82)), url("hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.card a,
+.timeline-item a {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
 /* ============================= FOOTER ============================ */
 
 .footer {
